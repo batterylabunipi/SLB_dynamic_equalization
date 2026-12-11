@@ -19,3 +19,6 @@ ref:
 includes a simulation platform that models a microgrid consisting of PV, BESS, and main grid connection for a residential application with a realistic power profile. The digital twin-based algorithm controls the activation of the dynamic balancing system based on the predicted evolution of the SoC. 
 
 ref: submitted at IEEE Open Journal of the Industrial Electronics Society
+
+### SLB_dyn_eq_platform_FINAL.zip
+Revised platform for batch simulation. Refer to this version for the latest updates.
